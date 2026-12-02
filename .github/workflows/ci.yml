@@ -31,7 +31,7 @@ jobs:
           sed -i 's/^OPENCODE_PASSWORD=.*/OPENCODE_PASSWORD=ci-only-dummy-please-ignore/' .env
           docker compose config --quiet
       - name: Lint Dockerfile
-        uses: hadolint/hadolint-action@v3.2.0
+        uses: hadolint/hadolint-action@v3.5.0
         with:
           dockerfile: Dockerfile
           config: .hadolint.yaml
